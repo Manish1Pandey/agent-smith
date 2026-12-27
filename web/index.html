@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07090d">
+<title>AgentMaster</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the lesson</a>
+<header class="bar">
+  <a class="brand" href="#" aria-label="AgentMaster, course map"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M5 10h8M15 9l7-5M15 11l7 5"/><circle cx="4" cy="10" r="3"/><circle cx="14" cy="10" r="3"/><circle cx="24" cy="4" r="3"/><circle cx="24" cy="16" r="3"/></svg><span>AgentMaster</span></a>
+  <button type="button" class="where" id="open-side" aria-haspopup="dialog" hidden><span id="where"></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5"/></svg></button>
+  <nav aria-label="Beside the lessons"><a href="#models">Models</a><a href="#check">Skill check</a><a class="review-link" id="review-link" href="#review"></a></nav>
+</header>
+<div class="shell" id="shell">
+  <aside class="side" id="side" aria-label="Lessons in this stage"></aside>
+  <main id="main" tabindex="-1"></main>
+</div>
+<noscript>AgentMaster needs JavaScript to run your code.</noscript>
+</body>
+</html>
