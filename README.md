@@ -101,6 +101,7 @@ A **skill check** before, after Stage 4 and two weeks later shows what you can w
 - **Internet:** For the setup, the videos and the optional online parts. Everything else works without it.
 - **Your data:** Your code, your progress and your talk with the tutor stay on your computer.
 - **Costs:** None. What needs an account or money, such as hosting, is marked as optional.
+- **Licence:** [MIT](LICENSE). You may use, change and share the course, also in your own work, if you keep the licence text. The [fonts](web/fonts) and the [code editor](web/editor-LICENSE.txt) inside it keep their own free licences.
 
 <details>
 <summary><b>What does the setup do when something fails?</b></summary>
