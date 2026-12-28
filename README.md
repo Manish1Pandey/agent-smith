@@ -6,7 +6,7 @@
 
 macOS &nbsp;·&nbsp; Windows &nbsp;·&nbsp; Linux &nbsp;&nbsp;—&nbsp;&nbsp; no account, no API key, no cost
 
-**[Start](#start)** &nbsp;·&nbsp; **[A lesson](#a-lesson-has-six-steps)** &nbsp;·&nbsp; **[The tutor](#a-tutor-that-explains-and-does-not-do-it-for-you)** &nbsp;·&nbsp; **[The route](#the-route)** &nbsp;·&nbsp; **[Good to know](#good-to-know)** &nbsp;·&nbsp; **[Guide](docs/GUIDE.md)**
+**[Start](#start)** &nbsp;·&nbsp; **[A lesson](#a-lesson-has-six-steps)** &nbsp;·&nbsp; **[The tutor](#a-tutor-that-explains-and-does-not-do-it-for-you)** &nbsp;·&nbsp; **[The route](#the-route)** &nbsp;·&nbsp; **[Built with](#built-with)** &nbsp;·&nbsp; **[Good to know](#good-to-know)** &nbsp;·&nbsp; **[Guide](docs/GUIDE.md)**
 
 </div>
 
@@ -92,6 +92,23 @@ Each stage ends with a project. Pass it, and the next stage opens. If you know a
 | 9 | **What teams add** | 7 | a deep agent with a long job |
 
 A **skill check** before, after Stage 4 and two weeks later shows what you can write without any help.
+
+## Built with
+
+You need to know none of this to begin. The lessons explain what you use, when you use it.
+
+| Part | Technology |
+|:--|:--|
+| **Agents** | [LangChain](https://github.com/langchain-ai/langchain) 1.7, [LangGraph](https://github.com/langchain-ai/langgraph) 1.3, [Deep Agents](https://github.com/langchain-ai/deepagents), MCP |
+| **Models on your computer** | [Ollama](https://ollama.com). The tutor is `qwen3:8b` |
+| **Answers from documents** | Chroma (search by meaning), BM25 (search by words), a MiniLM model that sorts the results, pypdf |
+| **Training your own model** | PyTorch, Transformers, PEFT (LoRA), starting from SmolLM2-135M |
+| **Speech** | Whisper tiny |
+| **Course server** | Python, FastAPI, Uvicorn, SQLite |
+| **Course page** | HTML, CSS and JavaScript without a framework, CodeMirror 6 for the code editor |
+| **The app you put online** | FastAPI, PostgreSQL 17, Docker Compose |
+| **Setup** | uv, shell scripts, PowerShell with WSL on Windows |
+| **Tests** | pytest |
 
 ## Good to know
 
